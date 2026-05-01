@@ -5,3 +5,6 @@ def add(a, b):
 
 assert add(2, 3) == 5
 print("Test passed!")
+
+#update test
+print("update test")
